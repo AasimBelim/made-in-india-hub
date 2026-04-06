@@ -1,0 +1,1 @@
+ALTER TABLE "product_attributes" ADD COLUMN "default_value" text;   

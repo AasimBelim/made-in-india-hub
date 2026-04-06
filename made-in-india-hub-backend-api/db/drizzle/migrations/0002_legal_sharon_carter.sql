@@ -1,0 +1,1 @@
+ALTER TABLE "product_review_views" ALTER COLUMN "user_id" DROP NOT NULL;
